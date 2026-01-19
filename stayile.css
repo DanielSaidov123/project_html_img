@@ -1,0 +1,44 @@
+nav {
+  position: sticky;
+  top: 0;
+  text-align: center;
+  height: 20px;
+  background-color: rgb(40, 40, 40);
+  padding: 10px 20px;
+  display: flex;
+  gap: 40px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+  padding: 0 10px;
+  border-right: 2px solid white;
+}
+
+.header-row {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.header-row h3 {
+  background-color: rgb(255, 0, 0);
+  padding: 10px 20px;
+}
+
+.header-row a {
+  text-decoration: none;
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+}
+
+a:active {
+  transform: scale(1.2);
+}
+
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+}
